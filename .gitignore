@@ -1,0 +1,44 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.vs/
+*.vcxproj.user
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Test executables
+simple_test
+test_*
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Documentation build
+docs/generated/
+
+# Personal configs
+.env
+config.local.*

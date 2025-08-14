@@ -1,0 +1,48 @@
+Educational Use License (EUL)
+
+Copyright (c) 2025 Advanced Process Research Tool
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software solely for educational, research,
+and non-commercial purposes, subject to the following conditions:
+
+EDUCATIONAL USE ONLY:
+1. The Software may only be used for educational purposes, security research,
+   academic study, and authorized penetration testing.
+
+2. Commercial use, redistribution for profit, or incorporation into commercial
+   products is strictly prohibited without explicit written permission.
+
+PROHIBITED USES:
+- Malicious activities or unauthorized access to computer systems
+- Any illegal activities under applicable laws and regulations  
+- Production system attacks or unauthorized penetration testing
+- Distribution of malware or malicious payloads
+- Any use that violates computer crime laws
+
+RESEARCH REQUIREMENTS:
+1. All research must be conducted in controlled, authorized environments
+2. Users must comply with all applicable laws and institutional policies
+3. Responsible disclosure principles must be followed for any discoveries
+4. Attribution must be maintained in derivative works
+
+LIABILITY DISCLAIMER:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+COMPLIANCE:
+By using this Software, you acknowledge that you have read this license,
+understand its terms, and agree to be bound by its conditions. You further
+acknowledge that the Software is intended for educational and research
+purposes only and that you will use it responsibly and in compliance with
+all applicable laws.
+
+CONTACT:
+For questions about licensing, commercial use, or security concerns,
+please contact the project maintainers through the official repository.
